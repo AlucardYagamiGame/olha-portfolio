@@ -2,7 +2,8 @@ export type Language = 'en' | 'ua';
 
 export type SectionId = 'home' | 'about' | 'skills' | 'projects' | 'contacts';
 
-export type ProjectId = 'niceGadgets' | 'todoApp' | 'bikeLanding';
+export type ProjectId =
+  'techRemind' | 'niceGadgets' | 'todoApp' | 'bikeLanding';
 
 export type FactId = 'conversion' | 'speed' | 'costs' | 'markets';
 
@@ -13,11 +14,6 @@ export type ContactId = 'linkedin' | 'github' | 'telegram' | 'email';
 export interface QuickFact {
   title: string;
   text: string;
-}
-
-export interface StatItem {
-  value: string;
-  label: string;
 }
 
 export interface HeroCard {
@@ -56,7 +52,6 @@ export interface Dictionary {
     viewProjects: string;
     contactMe: string;
     photoAlt: string;
-    stats: readonly StatItem[];
     cards: Record<HeroCardId, HeroCard>;
     techLabel: string;
   };

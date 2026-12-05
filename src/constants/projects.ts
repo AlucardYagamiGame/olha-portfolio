@@ -1,5 +1,6 @@
 import bikeLanding from '@/assets/projects/bike-landing.webp';
 import niceGadgets from '@/assets/projects/nice-gadgets.webp';
+import techRemind from '@/assets/projects/techremind.webp';
 import todoAppLight from '@/assets/projects/todo-app-light.webp';
 import todoApp from '@/assets/projects/todo-app.svg';
 
@@ -21,6 +22,27 @@ export interface Project {
 }
 
 export const PROJECTS: readonly Project[] = [
+  {
+    id: 'techRemind',
+    image: techRemind,
+    imageWidth: 1200,
+    imageHeight: 574,
+    tags: [
+      'React 19',
+      'TypeScript',
+      'Node.js',
+      'Express',
+      'PostgreSQL',
+      'Drizzle ORM',
+      'Zod',
+      'Tailwind CSS',
+      'Playwright',
+    ],
+    code: 'https://github.com/AlucardYagamiGame/TechRemind',
+    demo: 'https://techremind.onrender.com',
+    featured: true,
+    released: '2026-12',
+  },
   {
     id: 'niceGadgets',
     image: niceGadgets,

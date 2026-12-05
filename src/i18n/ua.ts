@@ -31,15 +31,10 @@ export const ua: Dictionary = {
     ],
     headline: ['Масштабовані', 'вебдодатки на React', 'і TypeScript.'],
     description:
-      'Допомагаю інженерним командам із {суворою типізацією}, {чистою архітектурою}, доступністю за {WCAG} та {serverless}-бекендом.',
+      'Створюю вебдодатки з {адаптивним UI}, інтеграцією {REST API}, {CI/CD деплоєм} та {AI-інструментами}, які перетворюють ідеї на живі продукти.',
     viewProjects: 'Переглянути проєкти',
     contactMe: 'Обговорити проєкт',
     photoAlt: 'Фото Ольги Щербатюк',
-    stats: [
-      { value: '100%', label: 'Strict TypeScript' },
-      { value: 'INP < 200ms', label: 'ціль за затримкою взаємодії' },
-      { value: 'Mobile-First', label: 'адаптив від 320px' },
-    ],
     cards: {
       speed: {
         kicker: 'Core Web Vitals',
@@ -56,35 +51,35 @@ export const ua: Dictionary = {
     kicker: 'Інженерний підхід',
     title: 'Підтримуваний код, вимірювана швидкодія',
     paragraphs: [
-      'Я створюю вебпродукти на {TypeScript} і {React}. Суворі типи документують потік даних, ловлять помилки на етапі збірки та пришвидшують рефакторинг й онбординг. Стан живе в Zustand, стилі — в SCSS Modules.',
-      'У Nice Gadgets, e-commerce застосунку, я зробила каталог товарів із фільтрами, кошик із синхронізацією в акаунті, оформлення замовлення з пошуком відділень Нової пошти та {AI-пошук}. Бекенд працює на serverless-функціях і Supabase, тож власної серверної інфраструктури, яку треба оплачувати й підтримувати, немає.',
-      'Швидкодія, {доступність} і локалізація входять у definition of done. Lazy loading та оптимізація зображень націлені на Core Web Vitals, семантична розмітка відповідає WCAG, а інтерфейс EN/UA працює з однієї кодової бази.',
+      'База моїх проєктів — {TypeScript} і {React} з перевірками типів та ESLint у GitHub Actions, а решту стеку підбираю під задачу: Zustand і SCSS Modules для клієнтських SPA або Tailwind і Express для full-stack.',
+      'Підхід до бекенду теж залежить від продукту: у TechRemind {REST API} на Node.js, Express і Neon PostgreSQL (Drizzle ORM), а в Nice Gadgets — Supabase і Vercel serverless-функції для захисту ключів.',
+      'Маю досвід з BEM і Atomic Design, але в архітектурі додатків надаю перевагу фіча-підходу — коли логіка, стан і UI групуються за функціоналом. У команді спираюся на принципи {Agile}: канбан-дошка в Jira, швидкі сінки по ходу задач і гнучка зміна пріоритетів замість жорсткого плану.',
+      'Інструменти на кшталт {Claude Code} беруть на себе рутину й тести, тоді як архітектурні рішення тримаю за собою.',
     ],
     factsTitle: 'Що ви отримуєте',
     facts: {
       conversion: {
-        title: 'Суворий TypeScript',
-        text: '→ Менше помилок у рантаймі, швидший рефакторинг і онбординг',
+        title: 'PageSpeed & DevTools',
+        text: '→ Аналіз завантаження й CLS у DevTools; 93–100 у PageSpeed Insights',
       },
       speed: {
-        title: 'Lazy loading і оптимізація зображень',
-        text: '→ Кращі Core Web Vitals і швидке перше завантаження',
+        title: 'Git Branching Workflow',
+        text: "→ Робота у feature-гілках, pull requests і рев'ю перед злиттям у main",
       },
       costs: {
-        title: 'Serverless і Supabase',
-        text: '→ Без підтримки серверів і швидкий старт',
+        title: 'CI/CD та автодеплой',
+        text: '→ Husky pre-commit хуки та автодеплой на Vercel, Cloudflare і Render',
       },
       markets: {
-        title: 'WCAG та EN/UA i18n',
-        text: '→ Доступний інтерфейс, дві мови з однієї кодової бази',
+        title: 'Mobile-First верстка',
+        text: '→ Адаптив від 320px на SCSS-міксинах, Flexbox та CSS Grid',
       },
     },
   },
   skills: {
     kicker: 'Навички та досвід',
     title: 'Мій стек',
-    description:
-      'Типізована екосистема React із безсерверною інфраструктурою: швидкий запуск, надійність у продакшені та проста підтримка.',
+    description: '',
   },
   projects: {
     kicker: 'Портфоліо',
@@ -96,6 +91,17 @@ export const ua: Dictionary = {
     demo: 'Демо',
     screenshotAlt: (title) => `Скріншот проєкту ${title}`,
     items: {
+      techRemind: {
+        title: 'TechRemind',
+        kicker: 'EdTech · Full-stack · У розробці',
+        description:
+          'Тренажер для повторення знань перед техчеками та іспитами: публічні теми українською й англійською, режими Self-Check і Quiz, готовність по кожній темі та черга повторення того, що починає забуватися.',
+        highlights: [
+          'Ролі (гість, юзер, адмін): тренування без входу, прогрес та аналітика',
+          'Алгоритм повторень: повернення питань через 14 днів та скидання через 30',
+          'Режими Self-Check і Quiz, розумна черга тем та автодеплой на Render',
+        ],
+      },
       niceGadgets: {
         title: 'Nice Gadgets',
         kicker: 'E-commerce · Тімлід & техлід',

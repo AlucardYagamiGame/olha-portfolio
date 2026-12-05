@@ -31,15 +31,10 @@ export const en: Dictionary = {
     ],
     headline: ['Scalable web apps', 'built with React', 'and TypeScript.'],
     description:
-      'I help engineering teams with {strict typing}, {clean architecture}, {WCAG} accessibility and a {serverless} backend that goes live without running servers.',
+      'I build web apps with {responsive UI}, {REST API} integration, {CI/CD deploy}, and {AI workflows} that turn ideas into working products.',
     viewProjects: 'See the projects',
     contactMe: 'Discuss your project',
     photoAlt: 'Photo of Olha Shcherbatiuk',
-    stats: [
-      { value: '100%', label: 'Strict TypeScript' },
-      { value: 'INP < 200ms', label: 'interaction delay target' },
-      { value: 'Mobile-First', label: 'responsive layouts from 320px' },
-    ],
     cards: {
       speed: {
         kicker: 'Core Web Vitals',
@@ -56,35 +51,35 @@ export const en: Dictionary = {
     kicker: 'Engineering approach',
     title: 'Maintainable code, measurable performance',
     paragraphs: [
-      'I build web products with {TypeScript} and {React}. Strict types document the data flow, catch errors at build time and make refactoring and onboarding faster. State lives in Zustand, styles in SCSS Modules.',
-      'In Nice Gadgets, an e-commerce app, I built the product catalog with filters, a cart synced to the account, checkout with Nova Poshta branch search and an {AI search}. The backend runs on serverless functions and Supabase, so there is no own server infrastructure to pay for or maintain.',
-      'Performance, {accessibility} and localization are part of the definition of done. Lazy loading and image optimization target Core Web Vitals, semantic markup follows WCAG, and the EN/UA interface runs from one codebase.',
+      'My core stack is {TypeScript} and {React} with type checks and ESLint in GitHub Actions, while the rest depends on the task: Zustand and SCSS Modules for client SPAs, or Tailwind and Express for full-stack apps.',
+      'My backend approach also depends on the product: in TechRemind, it is a {REST API} on Node.js, Express, and Neon PostgreSQL (Drizzle ORM), while in Nice Gadgets — Supabase and Vercel serverless functions to keep keys secure.',
+      'I have experience with BEM and Atomic Design, but for app architecture I prefer a feature-based approach — grouping logic, state, and UI by functionality. In teams, I rely on {Agile} principles: a Kanban board in Jira, quick syncs along the way, and flexible priorities over a rigid plan.',
+      'Tools like {Claude Code} handle routine work and tests, while I keep architectural decisions in my own hands.',
     ],
     factsTitle: 'What you get',
     facts: {
       conversion: {
-        title: 'Strict TypeScript',
-        text: '→ Fewer runtime errors, faster refactoring and onboarding',
+        title: 'PageSpeed & DevTools',
+        text: '→ Debugging load and CLS in DevTools; 93–100 PageSpeed scores',
       },
       speed: {
-        title: 'Lazy loading & image optimization',
-        text: '→ Better Core Web Vitals and a quick first load',
+        title: 'Git Branching Workflow',
+        text: '→ Feature branches, pull requests, and code reviews before merging to main',
       },
       costs: {
-        title: 'Serverless & Supabase',
-        text: '→ No servers to maintain and a quick start',
+        title: 'CI/CD & Auto-Deploy',
+        text: '→ Husky pre-commit hooks and automated deploys to Vercel, Cloudflare, and Render',
       },
       markets: {
-        title: 'WCAG & EN/UA i18n',
-        text: '→ Accessible interface, two languages from one codebase',
+        title: 'Mobile-First Responsive UI',
+        text: '→ Scaling layouts from 320px up with SCSS mixins, Flexbox, and Grid',
       },
     },
   },
   skills: {
     kicker: 'Skills & expertise',
     title: 'My tech stack',
-    description:
-      'Full-stack web development with React, TypeScript, and Supabase: clean architecture, automated workflows, and responsive design.',
+    description: '',
   },
   projects: {
     kicker: 'Portfolio',
@@ -96,6 +91,17 @@ export const en: Dictionary = {
     demo: 'Live demo',
     screenshotAlt: (title) => `Screenshot of ${title}`,
     items: {
+      techRemind: {
+        title: 'TechRemind',
+        kicker: 'EdTech · Full-stack · In development',
+        description:
+          'A trainer for revising knowledge before tech checks and exams: public topics in English and Ukrainian, Self-Check and Quiz modes, readiness per topic and a review queue for what is starting to fade.',
+        highlights: [
+          'Roles (guest, user, admin): instant guest mode, saved progress & analytics',
+          'Spaced repetition: questions return after 14 days and reset after 30',
+          'Self-Check and Quiz modes, smart topic queue & auto-deploy to Render',
+        ],
+      },
       niceGadgets: {
         title: 'Nice Gadgets',
         kicker: 'E-commerce · Team lead & Tech lead',
