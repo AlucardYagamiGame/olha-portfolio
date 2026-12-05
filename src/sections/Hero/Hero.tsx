@@ -137,19 +137,6 @@ export const Hero = () => {
               </PillLink>
             </span>
           </div>
-
-          <ul className={styles.stats}>
-            {t.hero.stats.map(({ value, label }) => (
-              <li
-                key={value}
-                className={`${styles.stat} ${styles.enter}`}
-                style={delay(1.1)}
-              >
-                <span className={styles.statValue}>{value}</span>
-                <span className={styles.statLabel}>{label}</span>
-              </li>
-            ))}
-          </ul>
         </div>
 
         <div
