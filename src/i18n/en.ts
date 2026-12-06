@@ -54,7 +54,7 @@ export const en: Dictionary = {
       'My core stack is {TypeScript} and {React} with type checks and ESLint in GitHub Actions, while the rest depends on the task: Zustand and SCSS Modules for client SPAs, or Tailwind and Express for full-stack apps.',
       'My backend approach also depends on the product: in TechRemind, it is a {REST API} on Node.js, Express, and Neon PostgreSQL (Drizzle ORM), while in Nice Gadgets — Supabase and Vercel serverless functions to keep keys secure.',
       'I have experience with BEM and Atomic Design, but for app architecture I prefer a feature-based approach — grouping logic, state, and UI by functionality. In teams, I rely on {Agile} principles: a Kanban board in Jira, quick syncs along the way, and flexible priorities over a rigid plan.',
-      'Tools like {Claude Code} handle routine work and tests, while I keep architectural decisions in my own hands.',
+      'Tools like {Claude Code} speed up refactoring, tests, and testing ideas, while I keep architectural decisions in my own hands.',
     ],
     factsTitle: 'What you get',
     facts: {
