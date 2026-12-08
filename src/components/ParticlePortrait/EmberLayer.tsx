@@ -231,7 +231,16 @@ export const EmberLayer = () => {
         running = false;
         cancelAnimationFrame(frameId);
       }
+
+      // Reduced motion: leave no frozen particles behind.
+      if (reduced.matches) {
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
     };
+
+    // The setting can change while the page is open.
+    reduced.addEventListener('change', sync);
 
     const resize = () => {
       const { width } = canvas.getBoundingClientRect();
@@ -308,6 +317,10 @@ export const EmberLayer = () => {
         body = mask;
         begin();
       };
+      // Without the mask the particles stay off; say why.
+      mask.onerror = () => {
+        console.warn('Portrait mask failed to load, particles are off.');
+      };
       mask.src = PORTRAIT.light.small;
     }
 
@@ -323,6 +336,7 @@ export const EmberLayer = () => {
       cancelled = true;
       running = false;
       cancelIdle();
+      reduced.removeEventListener('change', sync);
       window.removeEventListener('load', onLoad);
       cancelAnimationFrame(frameId);
       resizeObserver.disconnect();
