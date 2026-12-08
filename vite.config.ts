@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import { fileURLToPath, URL } from 'node:url';
 
 import react from '@vitejs/plugin-react';
@@ -19,5 +20,13 @@ export default defineConfig(({ mode }) => ({
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
+  },
+  test: {
+    environment: 'jsdom',
+    execArgv:
+      process.allowedNodeEnvironmentFlags.has('--no-experimental-webstorage') ?
+        ['--no-experimental-webstorage']
+      : [],
+    setupFiles: './src/test/setup.ts',
   },
 }));
