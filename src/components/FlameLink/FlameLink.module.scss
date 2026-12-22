@@ -24,7 +24,6 @@
   isolation: isolate;
 }
 
-// Outer aura: flares on the side the cursor is closer to.
 .aura {
   position: absolute;
   z-index: -1;
@@ -74,7 +73,6 @@ a.link {
   }
 }
 
-// Hot spot inside the pill: follows the cursor, sits under the label.
 .core {
   position: absolute;
   z-index: -1;
@@ -142,8 +140,6 @@ a.link {
   filter: blur(5px);
 }
 
-// The label and the arrow sit on the flame, so they darken with it: the label
-// follows the flame with a gradient fill, the arrow darkens when it is close.
 .label {
   display: inline-block;
 }
