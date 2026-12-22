@@ -51,15 +51,12 @@
   pointer-events: none;
 }
 
-// Layer 3 (front): the still portrait on a transparent background.
 .portrait {
   z-index: 2;
   object-fit: contain;
 
-  // Dissolve the bottom edge instead of cutting it.
   mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
 
-  // Light theme: a longer, cleaner fade.
   :global(:root[data-theme='light']) & {
     mask-image: linear-gradient(to bottom, black 65%, transparent 98%);
   }
