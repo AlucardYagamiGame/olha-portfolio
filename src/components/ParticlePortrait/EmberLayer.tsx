@@ -6,7 +6,6 @@ import { PORTRAIT, SIZE, preloadPortrait } from './images';
 import styles from './ParticlePortrait.module.scss';
 import { SPAWN } from './spawn';
 
-/** Many small particles give the fine, detailed grain of the reference. */
 const COUNT = 420;
 
 /** Phones get fewer particles and a lower canvas resolution. */
@@ -144,7 +143,6 @@ export const EmberLayer = () => {
       p.age = 0;
       p.vx = 0;
       p.vy = -1;
-      // Mostly specks, a few bigger grains.
       p.size =
         Math.random() < 0.85 ?
           0.9 + Math.random() * 1.3
@@ -185,7 +183,6 @@ export const EmberLayer = () => {
 
         const k = p.age / p.life;
 
-        // The sway grows as the particle rises and cools.
         p.vx = p.drift + Math.cos(p.age * 2.4 + p.phase) * (6 + 34 * k);
         p.vy = -p.rise * (1 - 0.35 * k);
         p.x = Math.max(MIN_X, p.x + p.vx * dt);
@@ -231,7 +228,15 @@ export const EmberLayer = () => {
         running = false;
         cancelAnimationFrame(frameId);
       }
+
+      // Reduced motion: leave no frozen particles behind.
+      if (reduced.matches) {
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
     };
+
+    reduced.addEventListener('change', sync);
 
     const resize = () => {
       const { width } = canvas.getBoundingClientRect();
@@ -308,6 +313,9 @@ export const EmberLayer = () => {
         body = mask;
         begin();
       };
+      mask.onerror = () => {
+        console.warn('Portrait mask failed to load, particles are off.');
+      };
       mask.src = PORTRAIT.light.small;
     }
 
@@ -323,6 +331,7 @@ export const EmberLayer = () => {
       cancelled = true;
       running = false;
       cancelIdle();
+      reduced.removeEventListener('change', sync);
       window.removeEventListener('load', onLoad);
       cancelAnimationFrame(frameId);
       resizeObserver.disconnect();

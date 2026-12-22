@@ -8,7 +8,7 @@ on:
 
 jobs:
   check:
-    name: Type check, lint, format and build
+    name: Type check, lint, format, test and build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -31,6 +31,9 @@ jobs:
 
       - name: Check formatting
         run: npm run format:check
+
+      - name: Test
+        run: npm run test:run
 
       - name: Build
         run: npm run build

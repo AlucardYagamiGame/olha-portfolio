@@ -25,6 +25,8 @@ export const ShadowLayer = () => {
         { '--shadow-shape': `url(${PORTRAIT.light.small})` } as CSSProperties
       }
       aria-hidden="true"
-    />
+    >
+      <div className={styles.shadowShape} />
+    </div>
   );
 };

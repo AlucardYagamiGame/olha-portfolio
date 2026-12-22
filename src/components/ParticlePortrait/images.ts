@@ -34,4 +34,11 @@ export const preloadPortrait = (theme: Theme) => {
   image.sizes = PORTRAIT_SIZES;
   image.srcset = PORTRAIT[theme].srcSet;
   image.src = PORTRAIT[theme].large;
+
+  // The light theme also uses the small file as a mask on every screen size.
+  if (theme === 'light') {
+    const mask = new Image();
+
+    mask.src = PORTRAIT.light.small;
+  }
 };

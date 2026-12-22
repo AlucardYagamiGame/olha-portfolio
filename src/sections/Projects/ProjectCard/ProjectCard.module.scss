@@ -152,8 +152,6 @@
   gap: 10px;
   margin-top: 6px;
 
-  // The buttons share the full width of the card in two equal columns (two
-  // buttons side by side, four as a 2x2 grid), tall enough to tap.
   > a {
     justify-content: center;
     min-height: 44px;

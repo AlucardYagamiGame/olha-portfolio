@@ -26,7 +26,7 @@ export const PROJECTS: readonly Project[] = [
     id: 'techRemind',
     image: techRemind,
     imageWidth: 1200,
-    imageHeight: 578,
+    imageHeight: 576,
     tags: [
       'TypeScript',
       'React',

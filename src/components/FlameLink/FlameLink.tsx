@@ -88,7 +88,6 @@ export const FlameLink = ({ href, children, withArrow }: FlameLinkProps) => {
         paint();
         frame = 0;
 
-        // The flame has fully faded out, so the label's flame styling can go.
         if (targetGlow === 0) {
           delete wrap.dataset.hot;
         }
